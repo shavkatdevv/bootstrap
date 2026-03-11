@@ -78,26 +78,25 @@ function App() {
         </div>
       </nav>
       <div className="bg-light p-5 text-center border-bottom">
-        <h1 className="fw-bold">Welcome to Blog Home!</h1>
-        <p>Bootstrap 5 starter layout for your next blog homepage</p>
+        <h1 className="fw-bold">Welcome to Porsche Home!</h1>
+        <p>You can see Porsche's some popular models</p>
       </div>
       <div className="container p-3">
         <div className="row border-bottom">
           <div className="col-12 p-2">
             <div class="card">
               <img
-                src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUh-a8H5G7op9ARWCBYaZImYlvOWxweInEzw&s"
                 class="card-img-top"
                 alt="..."
               />
               <div class="card-body">
-                <h5 class="card-title">Card title</h5>
+                <h5 class="card-title">Porche logo</h5>
                 <p class="card-text">
-                  Some quick example text to build on the card title and make up
-                  the bulk of the card's content.
+                  You can see porsche logo
                 </p>
                 <a href="#" class="btn btn-primary">
-                  Go somewhere
+                  About machine
                 </a>
               </div>
             </div>
@@ -105,18 +104,17 @@ function App() {
           <div className="col-sm-6 col-12 p-2">
             <div class="card">
               <img
-                src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg"
+                src="https://cdn.elferspot.com/wp-content/uploads/2024/09/08/vorne-links-scaled.jpg?class=xl"
                 class="card-img-top"
                 alt="..."
               />
               <div class="card-body">
-                <h5 class="card-title">Card title</h5>
+                <h5 class="card-title">Porsche 991 Carrere S 2012</h5>
                 <p class="card-text">
-                  Some quick example text to build on the card title and make up
-                  the bulk of the card's content.
+                  You can see white color machine of porsche model
                 </p>
                 <a href="#" class="btn btn-primary">
-                  Go somewhere
+                  About machine
                 </a>
               </div>
             </div>
@@ -124,18 +122,17 @@ function App() {
           <div className="col-sm-6 col-12 p-2">
             <div class="card">
               <img
-                src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg"
+                src="https://hips.hearstapps.com/mtg-prod/65ca9f0aa7a49e000887d6f0/2012-porsche-911-club-coupe-front-three-quarter.jpg?w=768&width=768&q=75&format=webp"
                 class="card-img-top"
                 alt="..."
               />
               <div class="card-body">
-                <h5 class="card-title">Card title</h5>
+                <h5 class="card-title">Porche caiman</h5>
                 <p class="card-text">
-                  Some quick example text to build on the card title and make up
-                  the bulk of the card's content.
+                  You can see black color and height smaller than other type of porsche
                 </p>
                 <a href="#" class="btn btn-primary">
-                  Go somewhere
+                  About machine
                 </a>
               </div>
             </div>
@@ -143,18 +140,17 @@ function App() {
           <div className="col-sm-6 col-12 p-2">
             <div class="card">
               <img
-                src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg"
+                src="https://thumbs.dreamstime.com/b/brussels-motor-show-porche-porsche-race-car-displayed-features-sleek-design-striking-black-metallic-silver-430846695.jpg"
                 class="card-img-top"
                 alt="..."
               />
               <div class="card-body">
-                <h5 class="card-title">Card title</h5>
+                <h5 class="card-title">Porche Stock</h5>
                 <p class="card-text">
-                  Some quick example text to build on the card title and make up
-                  the bulk of the card's content.
+                  This machine has tuninged for race
                 </p>
                 <a href="#" class="btn btn-primary">
-                  Go somewhere
+                  About machine
                 </a>
               </div>
             </div>
@@ -162,18 +158,17 @@ function App() {
           <div className="col-sm-6 col-12 p-2">
             <div class="card">
               <img
-                src="https://dummyimage.com/850x350/dee2e6/6c757d.jpg"
+                src="https://miglior.co.uk/wp-content/uploads/2019/10/237-8377.jpg"
                 class="card-img-top"
                 alt="..."
               />
               <div class="card-body">
-                <h5 class="card-title">Card title</h5>
+                <h5 class="card-title">Porche GT3RS</h5>
                 <p class="card-text">
-                  Some quick example text to build on the card title and make up
-                  the bulk of the card's content.
+                  It looks like to sold for avto city
                 </p>
                 <a href="#" class="btn btn-primary">
-                  Go somewhere
+                  About machine
                 </a>
               </div>
             </div>
@@ -182,7 +177,7 @@ function App() {
         <div className="d-flex p-2 justify-center">
           <nav aria-label="Page navigation example">
   <ul class="pagination">
-    <li class="page-item"><a class="page-link" href="#">Newer</a></li>
+    <li class="page-item"><a class="page-link" href="#">Never</a></li>
     <li class="page-item"><a class="page-link active" href="#">1</a></li>
     <li class="page-item"><a class="page-link" href="#">2</a></li>
     <li class="page-item"><a class="page-link" href="#">3</a></li>
@@ -194,7 +189,7 @@ function App() {
         </div>
       </div>
       <div className="bg-dark p-5 text-center">
-        <p className="text-white mb-0">Copyright © Your Website 2023</p>
+        <p className="text-white mb-0">Copyright © Your Website 2026</p>
       </div>
     </div>
   );
